@@ -1,1 +1,1 @@
-this README was last committed by the real Allen Crawford, but with my local user.name set to "mtboren"
+this README was last committed by the real Allen Crawford, but with my local user.name set to "mtboren" and user.email set to "technology@ddayinc.com"
