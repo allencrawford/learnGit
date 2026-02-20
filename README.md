@@ -1,2 +1,1 @@
-future cool README.md
-edit
+this README was last committed by the real Allen Crawford, but with my local user.name set to "mtboren"
