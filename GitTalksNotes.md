@@ -13,7 +13,7 @@ Some rough notes from conversations.
 ## Tooling
 - `git` -- binary for CLI action
 - VSCode for IDE
-- VSCode Version Control extension for controlling version, interacting w GH, etc
+- VSCode Version Control extension for controlling version, interacting w GH, etc.
 - GHE 2FA authentication from tools (`git`, IDE, wherever)
 
 ## Conflicts -- how to not break sht?!
